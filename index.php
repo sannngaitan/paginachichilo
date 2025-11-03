@@ -297,7 +297,12 @@ if ($conexion->connect_error) {
       </section>
     </div>
 
+      <center>
+      <li><strong>Hecho por GAITAN, CONTRERAS.</strong></li>
+      </center>
+
   </footer>
 
 </body>
 </html>
+
