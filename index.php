@@ -233,19 +233,19 @@ if ($conexion->connect_error) {
             </thead><tbody>';
 
     while ($row = $res->fetch_assoc()) {
-      $fechaBonita = $row['fecha'] ? date('d/m/Y', strtotime($row['fecha'])) : '-';
-      $horaBonita  = $row['hora']  ? date('H:i',    strtotime($row['hora']))  : '-';
-      $regBonita   = $row['fecha_registro'] ? date('d/m/Y H:i', strtotime($row['fecha_registro'])) : '-';
+      $fecha = $row['fecha'] ? date('d/m/Y', strtotime($row['fecha'])) : '-';
+      $hora  = $row['hora']  ? date('H:i',    strtotime($row['hora']))  : '-';
+      $reg   = $row['fecha_registro'] ? date('d/m/Y H:i', strtotime($row['fecha_registro'])) : '-';
 
       echo '<tr>';
       echo '  <td>'.htmlspecialchars($row['id']).'</td>';
       echo '  <td>'.htmlspecialchars($row['nombre']).'</td>';
       echo '  <td>'.htmlspecialchars($row['telefono']).'</td>';
       echo '  <td>'.htmlspecialchars($row['email']).'</td>';
-      echo '  <td>'.htmlspecialchars($fechaBonita).'</td>';
-      echo '  <td>'.htmlspecialchars($horaBonita).'</td>';
+      echo '  <td>'.htmlspecialchars($fecha).'</td>';
+      echo '  <td>'.htmlspecialchars($hora).'</td>';
       echo '  <td>'.nl2br(htmlspecialchars($row['mensaje'])).'</td>';
-      echo '  <td>'.htmlspecialchars($regBonita).'</td>';
+      echo '  <td>'.htmlspecialchars($reg).'</td>';
       echo '</tr>';
     }
 
@@ -305,4 +305,5 @@ if ($conexion->connect_error) {
 
 </body>
 </html>
+
 
